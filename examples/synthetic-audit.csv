@@ -1,0 +1,4 @@
+relative_path,bytes,sha256,identical_paths
+./frame-a.txt,3,ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad,2
+./frame-b.txt,3,ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad,2
+./notes.txt,3,3608bca1e44ea6c4d268eb6db02260269892c0b42b86bbf1e77a6fa16c3c9282,1
